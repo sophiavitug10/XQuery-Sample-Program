@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<library>
+    <book id="1">
+        <title>Learning XQuery</title>
+        <author>John Smith</author>
+        <price>39.99</price>
+        <pages>320</pages>
+    </book>
+    <book id="2">
+        <title>XML Basics</title>
+        <author>Jane Doe</author>
+        <price>29.50</price>
+        <pages>210</pages>
+    </book>
+    <book id="3">
+        <title>Advanced XML</title>
+        <author>Robert Brown</author>
+        <price>49.00</price>
+        <pages>450</pages>
+    </book>
+</library>

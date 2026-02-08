@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<results><!-- ===================== --><!-- STRING FUNCTIONS --><!-- ===================== -->
+   <string-functions>
+      <book>
+         <original-title>Learning XQuery</original-title>
+         <upper-case>LEARNING XQUERY</upper-case>
+         <lower-case>learning xquery</lower-case>
+         <title-length>15</title-length>
+         <contains-XML>false</contains-XML>
+         <substring-example>Learnin</substring-example>
+      </book>
+      <book>
+         <original-title>XML Basics</original-title>
+         <upper-case>XML BASICS</upper-case>
+         <lower-case>xml basics</lower-case>
+         <title-length>10</title-length>
+         <contains-XML>true</contains-XML>
+         <substring-example>XML Bas</substring-example>
+      </book>
+      <book>
+         <original-title>Advanced XML</original-title>
+         <upper-case>ADVANCED XML</upper-case>
+         <lower-case>advanced xml</lower-case>
+         <title-length>12</title-length>
+         <contains-XML>true</contains-XML>
+         <substring-example>Advance</substring-example>
+      </book>
+   </string-functions>
+   <!-- ===================== -->
+   <!-- NUMERIC FUNCTIONS -->
+   <!-- ===================== -->
+   <numeric-functions>
+      <total-books>3</total-books>
+      <average-price>39.49666666666667</average-price>
+      <max-price>49</max-price>
+      <min-price>29.5</min-price>
+      <rounded-first-price>40</rounded-first-price>
+   </numeric-functions>
+   <!-- ===================== -->
+   <!-- SEQUENCE FUNCTIONS -->
+   <!-- ===================== -->
+   <sequence-functions>
+      <first-book-title>
+         <title>Learning XQuery</title>
+      </first-book-title>
+      <last-book-title>
+         <title>Advanced XML</title>
+      </last-book-title>
+      <first-two-books>
+         <title>Learning XQuery</title>
+         <title>XML Basics</title>
+      </first-two-books>
+      <reversed-titles>
+         <title>
+            <title>Advanced XML</title>
+         </title>
+         <title>
+            <title>XML Basics</title>
+         </title>
+         <title>
+            <title>Learning XQuery</title>
+         </title>
+      </reversed-titles>
+   </sequence-functions>
+</results>
